@@ -1,0 +1,356 @@
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    body {
+      position: relative;
+    }
+
+    .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Fixed Sticky Navbar */
+    .navbar-sticky-fix {
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 1030 !important;
+      background-color: #f2e9d8!important;
+    }
+
+        /* Navbar brand and menu links color */
+    .navbar-sticky-fix .navbar-brand,
+    .navbar-sticky-fix .nav-link {
+    color: #1b4332 !important; /* Dark forest green for clear contrast */
+    }
+
+    /* Hover and active menu states */
+    .navbar-sticky-fix .nav-link:hover,
+    .navbar-sticky-fix .nav-link.active {
+    color: #614b29 !important; /* Warm gold highlight */
+    }
+
+
+    /* Transparent Logo Styling */
+    .brand-logo-img {
+      height: 52px;
+      width: auto;
+      object-fit: contain;
+      background-color: transparent !important;
+      box-shadow: none !important;
+      
+    }
+
+    .footer-logo-img {
+      height: 56px;
+      width: auto;
+      object-fit: contain;
+      background-color: transparent !important;
+      filter: brightness(0) invert(1);
+    }
+
+    header#home {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Section Height Fitting */
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      scroll-margin-top: 56px;
+      margin: 0;
+    }
+
+    /* Editorial Hero Styling */
+    .hero-editorial-carousel,
+    .hero-editorial-carousel .carousel-inner,
+    .hero-editorial-carousel .carousel-item {
+      height: calc(100vh - 56px);
+      min-height: calc(100vh - 56px);
+    }
+
+    .hero-slide {
+      height: calc(100vh - 56px);
+      min-height: calc(100vh - 56px);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+    }
+
+    /* Hero Background Images */
+    .slide-overview {
+      background-image: linear-gradient(rgba(15, 28, 38, 0.55), rgba(15, 28, 38, 0.65)), 
+                        url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1600&auto=format&fit=crop');
+    }
+
+    .slide-forest {
+      background-image: linear-gradient(rgba(15, 28, 38, 0.45), rgba(15, 28, 38, 0.55)), 
+                        url('https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=1600&auto=format&fit=crop');
+    }
+
+    .slide-aquatic {
+      background-image: linear-gradient(rgba(15, 28, 38, 0.45), rgba(15, 28, 38, 0.55)), 
+                        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');
+    }
+
+    .slide-mountains {
+      background-image: linear-gradient(rgba(15, 28, 38, 0.45), rgba(15, 28, 38, 0.55)), 
+                        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600&auto=format&fit=crop');
+    }
+
+    .slide-arid {
+      background-image: linear-gradient(rgba(15, 28, 38, 0.45), rgba(15, 28, 38, 0.55)), 
+                        url('https://images.unsplash.com/photo-1542401886-65d6c61db217?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGVzZXJ0JTIwYWVzdGhldGljfGVufDB8fDB8fHwwq=80&w=1600&auto=format&fit=crop');
+    }
+
+    .letter-spacing-widest {
+      letter-spacing: 0.35em;
+    }
+
+    .btn-ghost-editorial {
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      color: #ffffff;
+      padding: 10px 32px;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(4px);
+      transition: all 0.3s ease;
+    }
+
+    .btn-ghost-editorial:hover {
+      background: #ffffff;
+      color: #111111;
+      border-color: #ffffff;
+    }
+
+
+    .side-peek-left,
+    .side-peek-right {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      opacity: 0.25;
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+      z-index: 2;
+    }
+    .side-peek-left { left: -20px; }
+    .side-peek-right { right: -20px; }
+
+  
+    .hero-carousel-indicators {
+      bottom: 25px;
+      margin-bottom: 0;
+    }
+    .hero-carousel-indicators [data-bs-target] {
+      width: 48px;
+      height: 2px;
+      background-color: rgba(255, 255, 255, 0.5);
+      border: none;
+      margin: 0 6px;
+      transition: all 0.3s ease;
+    }
+    .hero-carousel-indicators .active {
+      background-color: #ffffff;
+      height: 3px;
+    }
+
+   
+    .hero-carousel-control {
+      width: 8%;
+      opacity: 0.7;
+      transition: opacity 0.3s ease;
+    }
+    .hero-carousel-control:hover {
+      opacity: 1;
+    }
+
+    
+    #categories { 
+       background-color: #b7c2a9;
+    }
+
+    /* Base card transition setup */
+.category-card {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.category-card i {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+
+.card-forest:hover {
+  transform: translateY(-8px);
+  border-color: #198754 !important;
+  box-shadow: 0 10px 20px rgba(25, 135, 84, 0.2) !important;
+}
+.card-forest:hover i {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+  .card-aquatic:hover {
+    transform: translateY(-5px) rotate(1deg);
+    border-color: #0d6efd !important;
+    box-shadow: 0 10px 20px rgba(13, 110, 253, 0.2) !important;
+  }
+  .card-aquatic:hover i {
+    transform: translateY(-3px) scale(1.15);
+  }
+
+
+  .card-mountain:hover {
+    transform: scale(1.05);
+    border-color: #ffc107 !important;
+    box-shadow: 0 12px 24px rgba(255, 193, 7, 0.25) !important;
+  }
+  .card-mountain:hover i {
+    transform: translateY(-5px);
+  }
+
+  .card-arid:hover {
+    background-color: #fff8f0 !important;
+    border-color: #dc3545 !important;
+    box-shadow: 0 10px 20px rgba(220, 53, 69, 0.2) !important;
+  }
+  
+.card-arid:hover i {
+  transform: rotate(45deg) scale(1.1);
+}
+    #gallery { 
+       background-color: #d5d39e; 
+    }
+    
+    #about {
+      background: linear-gradient(rgba(12, 30, 20, 0.72), rgba(12, 30, 20, 0.78)), 
+                  url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat fixed;
+      color: #e19696;
+    }
+
+    #about .accordion-item {
+      background-color: rgba(255, 255, 255, 0.92);
+      border: none;
+      backdrop-filter: blur(5px);
+    }
+
+    #about .accordion-button {
+      background-color: rgba(255, 255, 255, 0.95);
+      color: #198754;
+    }
+
+    #about .accordion-button:not(.collapsed) {
+      background-color: #ffffff;
+      color: #0f5132;
+    }
+
+    #contact { 
+      background-color: #91b57d;
+     }
+
+    
+    .planet-card {
+      background-color: #d5f0c1;
+      min-height: 220px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      
+      
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    
+    .planet-card:hover {
+      transform: translateY(-6px); 
+      box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.12); 
+      cursor: pointer;
+    }
+
+
+    .gallery-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .gallery-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+    }
+    
+    .gallery-img-wrapper {
+      overflow: hidden;
+      height: 180px;
+    }
+    .gallery-img-wrapper img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .gallery-card:hover .gallery-img-wrapper img {
+      transform: scale(1.08);
+    }
+
+  
+  .custom-footer {
+    background-color: #d4d5ab;
+    color: #153723;
+  }
+
+  .footer-brand-title {
+    color: #153723;
+  }
+
+  .footer-heading {
+    color: #153723;
+  }
+
+
+  .footer-text {
+    color: #153723;
+  }
+
+  .footer-logo-img {
+  filter: none !important;
+  mix-blend-mode: multiply;
+}
+
+  .footer-link {
+    color: #153723;
+    transition: color 0.2s ease-in-out;
+  }
+
+  .footer-link:hover {
+    color: #644d22;
+  }
+
+  
+  .social-icon {
+    color: #153723;
+    transition: opacity 0.2s ease-in-out;
+  }
+
+  .social-icon:hover {
+    opacity: 0.8;
+  }
+
+  /* Divider Line */
+  .footer-divider {
+    border-color: #406035;
+    opacity: 1;
+  }
